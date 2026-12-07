@@ -1,16 +1,33 @@
-## Hi there 👋
+# Leandro Vilela
 
-<!--
-**leandroccpinfo-droid/leandroccpinfo-droid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Triagem e Desenvolvimento | CCP Informática
 
-Here are some ideas to get you started:
+Integrante do time de Triagem e Desenvolvimento da CCP Informática.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Desenvolvimento de ferramentas internas, automações e soluções para facilitar as rotinas da equipe técnica.
+
+---
+
+## Projetos
+
+| Projeto | Situação |
+|---|---|
+| CCP Troca de Lojas AFM-3000 | 🟢 Operacional |
+| CCP Diagnóstico | 🟢 Operacional |
+| CCP Monitor SEFAZ | 🟢 Concluído |
+
+## Possíveis projetos futuros
+
+- Utilitário de diagnóstico e recuperação de arquivos COBOL.
+- Visualizador de documentos fiscais NF-e e NFC-e.
+- Inventário e monitoramento de infraestrutura de rede.
+- Centralização de ferramentas de suporte técnico.
+- Automação de rotinas operacionais.
+
+## Tecnologias
+
+`PowerShell` `WinDev` `WLanguage` `HFSQL` `PostgreSQL` `COBOL` `Node.js` `TypeScript`
+
+---
+
+[CCP Informática](https://www.ccpinfo.com.br)

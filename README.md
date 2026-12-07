@@ -15,6 +15,8 @@ Desenvolvimento de ferramentas internas, automações e soluções para facilita
 | CCP Troca de Lojas AFM-3000 | 🟢 Operacional |
 | CCP Diagnóstico | 🟢 Operacional |
 | CCP Monitor SEFAZ | 🟢 Concluído |
+| CCP Troca de Lojas SGL-3000 | 🟡 Planejado |
+| CCP Troca de Lojas Multi | 🟡 Planejado |
 
 ## Possíveis projetos futuros
 
@@ -23,6 +25,8 @@ Desenvolvimento de ferramentas internas, automações e soluções para facilita
 - Inventário e monitoramento de infraestrutura de rede.
 - Centralização de ferramentas de suporte técnico.
 - Automação de rotinas operacionais.
+- Versão SGL-3000 do Troca de Lojas
+- Versão Multi-Sistema do Troca de Lojas.
 
 ## Tecnologias
 

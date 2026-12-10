@@ -12,7 +12,7 @@ Desenvolvimento de ferramentas internas, automações e soluções para facilita
 
 | Projeto | Situação |
 |---|---|
-| CCP Troca de Lojas AFM-3000 | 🟢 Operacional |
+| CCP Troca de Lojas | 🟢 Operacional |
 | CCP Diagnóstico | 🟢 Operacional |
 | CCP Monitor SEFAZ | 🟢 Concluído |
 | CCP Troca de Lojas SGL-3000 | 🟡 Planejado |

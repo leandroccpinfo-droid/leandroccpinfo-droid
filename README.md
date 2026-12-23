@@ -91,7 +91,9 @@ flowchart LR
 <div align="center">
   <img width="48%" src="https://github-stats-extended.vercel.app/api?username=leandroccpinfo-droid&show_icons=true&theme=github_dark&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub" />
   <img width="40%" src="https://github-stats-extended.vercel.app/api/top-langs?username=leandroccpinfo-droid&layout=compact&theme=github_dark&hide_border=true&locale=pt-br" alt="Linguagens nos repositórios" />
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=leandroccpinfo-droid&theme=github-dark&hide_border=true&custom_title=Atividade%20no%20GitHub" alt="Gráfico de atividades" />
+  <img width="95%"
+     src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=leandroccpinfo-droid&bg_color=0d1117&color=58a6ff&line=1677c8&point=ffffff&area=true&area_color=1677c8&hide_border=true&custom_title=Hist%C3%B3rico%20de%20Contribui%C3%A7%C3%B5es"
+     alt="Gráfico de atividades" />
 
   <sub>Indicadores baseados nos dados acessíveis aos serviços públicos; não representam necessariamente toda a atividade profissional.</sub>
 </div>

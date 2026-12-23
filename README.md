@@ -56,7 +56,7 @@ Atuo na investigação de problemas técnicos e no desenvolvimento de ferramenta
 | 🏪 **CCP Troca de Lojas** | ![Operacional](https://img.shields.io/badge/Operacional-238636?style=flat-square) |
 | 🔎 **CCP Diagnóstico** | ![Operacional](https://img.shields.io/badge/Operacional-238636?style=flat-square) |
 | 📡 **CCP Monitor SEFAZ** | ![Concluído](https://img.shields.io/badge/Conclu%C3%ADdo-238636?style=flat-square) |
-| 🏪 **CCP Troca de Lojas SGL-3000** | ![Planejado](https://img.shields.io/badge/Planejado-D29922?style=flat-square) |
+| 🏪 **CCP Troca de Lojas SGL-3000** | ![Concluído](https://img.shields.io/badge/Conclu%C3%ADdo-238636?style=flat-square) |
 | 🔄 **CCP Troca de Lojas Multi** | ![Planejado](https://img.shields.io/badge/Planejado-D29922?style=flat-square) |
 
 ## 🧭 Possíveis projetos futuros
